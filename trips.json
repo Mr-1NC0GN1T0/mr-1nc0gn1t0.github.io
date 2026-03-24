@@ -1,0 +1,7 @@
+import json, os
+
+def seed_database():
+    json_path = os.path.join(os.path.dirname(__file__), 'trips.json')
+    with open(json_path) as f:
+        trips_data = json.load(f)
+    # rest of the seed logic uses trips_data instead of SEED_TRIPS
